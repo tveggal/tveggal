@@ -1,7 +1,9 @@
 ## ![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=36BCF7&width=600&lines=Hi%2C+My+name+is+Thulasi;Welcome+to+my+GitHub+Profile!;Software+Developer+%7C+Tech+Enthusiast)
 ![Visitor Count](https://komarev.com/ghpvc/?username=john123&color=blue&style=flat-square&label=Profile+Views)
 
-## About Myself
+## About Me
+
+● I am currently a PhD student in Computer Science at Oklahoma State University, Prior to PhD, gained over nine years of extensive professional experience in Embedded Systems and Networking, with a strong background in systems software design, development, debugging, and maintenance. Worked predominantly in Research and Development divisions at leading organizations, including Nokia, Radisys Corporation, and Ribbon Communications.
 
 ## Connect With Me
 <p align="left">

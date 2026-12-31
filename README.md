@@ -4,7 +4,8 @@
 ## About Me
 
 ● I am currently a PhD student in Computer Science at Oklahoma State University. <br>
-● Prior to PhD, gained over a decade of extensive professional experience in Embedded Systems and Networking, with a strong background in systems software design, development, debugging, and maintenance. Worked predominantly in Research and Development divisions at leading organizations, including Nokia, Radisys Corporation, and Ribbon Communications.
+● My research interests include Programmable Networks, P4, Security, Decentralized Networks in intersection with AI. <br>
+● Prior to PhD, gained over a decade of extensive professional experience in Embedded Systems and Networking, with a strong background in systems software design, development, debugging, and maintenance.
 
 ## Connect With Me
 <p align="left">

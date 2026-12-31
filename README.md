@@ -2,10 +2,10 @@
 ![Visitor Count](https://komarev.com/ghpvc/?username=john123&color=blue&style=flat-square&label=Profile+Views)
 
 ## About Myself
-
+<--
 ● Currently pursuing PhD in Computer Science at Oklahoma State University. <br>
 ● Prior to PhD, gained over a decade of extensive professional experience in Embedded Systems and Networking, with a strong background in systems software design, development, debugging, and maintenance. Worked predominantly in Research and Development divisions at leading organizations, including Nokia, Radisys Corporation, and Ribbon Communications.
-
+-->
 ## Connect With Me
 <p align="left">
 <a href="https://www.linkedin.com/in/tveggala/" target="_blank">

@@ -1,11 +1,7 @@
-## Hi there 👋
+## Hi there, I'm Thulasi👋
 
 <!--
-**tveggal/tveggal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
+- 🔭 I am currently a PhD Student in Computer Science at Oklahoma State University.
 - 🌱 I’m currently learning ...
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...

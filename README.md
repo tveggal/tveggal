@@ -25,6 +25,22 @@
 <p align="left">
 <img src="https://skillicons.dev/icons?i=cpp,c,python,java,vscode,git,github" alt="Languages and Tools"/>
 </p>
+
+## 🏆 Certifications
+
+| Certification | Issuing Organization |
+|---|---|
+| CompTIA Security+ (SY0-701) | CompTIA |
+| Google Cybersecurity | Google/Coursera |
+| Oracle Certified Java 2 SE6 Professional | Oracle Corporation |
+| Cisco Certified Network Associate (640-802) | Cisco Systems |
+
+### 📜 Verified Credentials
+
+- [CompTIA Security+](https://www.credly.com/badges/dc09754f-b6e4-4ec8-a90f-067c24b88f37/linked_in_profile)
+- [Cisco CCNA](https://www.credly.com/badges/afb47bae-3d9d-47c8-b56a-954386cef0cc/public_url)
+- [Google Cybersecurity](https://www.coursera.org/account/accomplishments/specialization/QJC7DH40FACM)
+- [Oracle Certified Java](https://www.credly.com/badges/748bd199-e03c-4042-809a-d5c3903cc367/public_url)
 <!--
 - 🔭 I am currently a PhD Student in Computer Science at Oklahoma State University.
 - 🌱 I’m currently learning ...
